@@ -1,3 +1,4 @@
+```bash
 applelab@uok-i-mac22 Aziel  GIT % git init
 Reinitialized existing Git repository in /Users/applelab/Desktop/Aziel  GIT/.git/
 applelab@uok-i-mac22 Aziel  GIT % git clone https://github.com/fatimabobegoto-collab/Git-bundle-4-repo.git
@@ -41,3 +42,4 @@ applelab@uok-i-mac22 Git-bundle-4-repo % git config --local user.name "Leiza"
 applelab@uok-i-mac22 Git-bundle-4-repo % git config --local user.email "Leiza"
 applelab@uok-i-mac22 Git-bundle-4-repo % git config --local user.email "fatimabobegoto@gmail.com"
 applelab@uok-i-mac22 Git-bundle-4-repo % 
+```
